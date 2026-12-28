@@ -1,7 +1,7 @@
 # 快系统 Fast System (System 1)
 
 一条「屏幕视频流 + 光标位置 + 慢系统目标 → 策略网络 → 键鼠动作」的低延迟闭环。
-复刻马斯克 Groktimus / Digital Optimus 的**快系统**思路：快系统不是大模型，
+复刻神经元思路的**快系统**：快系统不是大模型，
 而是一个行为克隆策略网络，负责毫秒级反应；慢系统（大模型规划器）低频下目标。
 
 *A low-latency behavior-cloning policy loop: screen frames + cursor position +
