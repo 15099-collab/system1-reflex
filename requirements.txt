@@ -1,0 +1,10 @@
+# 快系统依赖（Python 3.10+）
+# GPU 训练请先单独装对应 CUDA 版 torch，再装本文件，避免被 CPU 版覆盖：
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+numpy>=1.26
+mss>=9.0.1          # 高性能屏幕采集
+pynput>=1.7.6       # 键鼠监听与控制
+opencv-python>=4.9  # 图像缩放
+torch>=2.2          # 策略网络训练/推理
+onnx>=1.16          # 可选：ONNX 导出
+onnxruntime>=1.18   # 可选：ONNX 推理（GPU 版装 onnxruntime-gpu，二选一）
