@@ -1,0 +1,15 @@
+# 采集数据含屏幕画面和键鼠记录，绝不提交
+data/
+ckpt/
+goal.json
+*.npz
+*.pt
+*.onnx
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
